@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus"
+    },
+    "resourcePrefix": {
+      "value": "azfree"
+    },
+    "adminSourceCidr": {
+      "value": "203.0.113.10/32"
+    },
+    "vmAdminUsername": {
+      "value": "azureuser"
+    },
+    "vmSshPublicKey": {
+      "value": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIexampleReplaceMe user@example"
+    },
+    "sqlAdminUsername": {
+      "value": "sqladminuser"
+    },
+    "sqlAdminPassword": {
+      "value": "ReplaceWithAStrongPassword123!"
+    },
+    "sqlFirewallRules": {
+      "value": [
+        {
+          "name": "home-office",
+          "startIpAddress": "203.0.113.10",
+          "endIpAddress": "203.0.113.10"
+        }
+      ]
+    }
+  }
+}
+

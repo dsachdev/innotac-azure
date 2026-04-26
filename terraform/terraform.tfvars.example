@@ -1,0 +1,16 @@
+location           = "eastus"
+resource_prefix    = "azfree"
+admin_source_cidr  = "203.0.113.10/32"
+vm_admin_username  = "azureuser"
+vm_ssh_public_key  = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIexampleReplaceMe user@example"
+sql_admin_username = "sqladminuser"
+sql_admin_password = "ReplaceWithAStrongPassword123!"
+
+sql_firewall_rules = [
+  {
+    name             = "home-office"
+    start_ip_address = "203.0.113.10"
+    end_ip_address   = "203.0.113.10"
+  }
+]
+
